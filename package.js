@@ -6,7 +6,7 @@ Package.describe({
 });
 
 Npm.depends({
-  localforage: '1.9.0',
+  localforage: '1.10.0',
 });
 
 Package.onUse(function (api) {
